@@ -1,5 +1,24 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-reddit-9",
+    "title": "r/smallbusiness Back-Office Operations",
+    "platform": "Reddit",
+    "category": "Small Business",
+    "memberCount": "1,400,000+ members",
+    "description": "Bookkeeping delegation, customer service desk coverage, and automated client appointment scheduling.",
+    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
+    "tags": [
+      "smallbiz",
+      "operations",
+      "delegation",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "virtual-assistants-agency-hub-discord-20261126-1",
     "title": "Founders & Operations Discord",
     "platform": "Discord",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -757,24 +776,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-reddit-9",
-    "title": "r/smallbusiness Back-Office Operations",
-    "platform": "Reddit",
-    "category": "Small Business",
-    "memberCount": "1,400,000+ members",
-    "description": "Bookkeeping delegation, customer service desk coverage, and automated client appointment scheduling.",
-    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
-    "tags": [
-      "smallbiz",
-      "operations",
-      "delegation",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-reddit-10",
