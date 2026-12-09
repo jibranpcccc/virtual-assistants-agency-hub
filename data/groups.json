@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-reddit-15",
+    "title": "r/RemoteJobs Verified Listings",
+    "platform": "Reddit",
+    "category": "Remote Hiring",
+    "memberCount": "85,000+ members",
+    "description": "Legitimate worldwide remote job vacancies for administrative assistants and customer support reps.",
+    "joinUrl": "https://www.reddit.com/r/RemoteJobs/",
+    "tags": [
+      "remotejobs",
+      "hiring",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-reddit-14",
     "title": "r/productivity Workflow Optimization",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -871,23 +889,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-reddit-15",
-    "title": "r/RemoteJobs Verified Listings",
-    "platform": "Reddit",
-    "category": "Remote Hiring",
-    "memberCount": "85,000+ members",
-    "description": "Legitimate worldwide remote job vacancies for administrative assistants and customer support reps.",
-    "joinUrl": "https://www.reddit.com/r/RemoteJobs/",
-    "tags": [
-      "remotejobs",
-      "hiring",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-discord-16",
