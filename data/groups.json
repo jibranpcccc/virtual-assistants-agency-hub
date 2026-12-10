@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-discord-16",
+    "title": "Virtual Assistants Global Discord",
+    "platform": "Discord",
+    "category": "VA Community",
+    "memberCount": "34,000+ members",
+    "description": "Active Discord for VAs sharing client management tips, rate cards, and software tool recommendations.",
+    "joinUrl": "https://discord.gg/virtualassistants",
+    "tags": [
+      "va",
+      "freelance",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-reddit-15",
     "title": "r/RemoteJobs Verified Listings",
     "platform": "Reddit",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -889,23 +907,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-discord-16",
-    "title": "Virtual Assistants Global Discord",
-    "platform": "Discord",
-    "category": "VA Community",
-    "memberCount": "34,000+ members",
-    "description": "Active Discord for VAs sharing client management tips, rate cards, and software tool recommendations.",
-    "joinUrl": "https://discord.gg/virtualassistants",
-    "tags": [
-      "va",
-      "freelance",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-discord-17",
