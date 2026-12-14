@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-discord-17",
+    "title": "Remote Workers Guild Discord",
+    "platform": "Discord",
+    "category": "Telework Support",
+    "memberCount": "48,000+ members",
+    "description": "Coworking pomodoro voice rooms, home office setup discussions, and global time zone management.",
+    "joinUrl": "https://discord.gg/remotework",
+    "tags": [
+      "remotework",
+      "coworking",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-discord-16",
     "title": "Virtual Assistants Global Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -907,23 +925,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-discord-17",
-    "title": "Remote Workers Guild Discord",
-    "platform": "Discord",
-    "category": "Telework Support",
-    "memberCount": "48,000+ members",
-    "description": "Coworking pomodoro voice rooms, home office setup discussions, and global time zone management.",
-    "joinUrl": "https://discord.gg/remotework",
-    "tags": [
-      "remotework",
-      "coworking",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-discord-18",
