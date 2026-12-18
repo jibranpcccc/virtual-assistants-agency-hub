@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-discord-18",
+    "title": "Freelancers Collective Discord",
+    "platform": "Discord",
+    "category": "Contractors",
+    "memberCount": "52,000+ members",
+    "description": "Proposal reviews, pricing negotiation strategies, and international wire transfer payment advice.",
+    "joinUrl": "https://discord.gg/freelance",
+    "tags": [
+      "freelance",
+      "rates",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-discord-17",
     "title": "Remote Workers Guild Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -925,23 +943,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-discord-18",
-    "title": "Freelancers Collective Discord",
-    "platform": "Discord",
-    "category": "Contractors",
-    "memberCount": "52,000+ members",
-    "description": "Proposal reviews, pricing negotiation strategies, and international wire transfer payment advice.",
-    "joinUrl": "https://discord.gg/freelance",
-    "tags": [
-      "freelance",
-      "rates",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-discord-19",
