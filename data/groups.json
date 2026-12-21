@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-discord-19",
+    "title": "Upwork & Freelance Pros Discord",
+    "platform": "Discord",
+    "category": "Platform Freelancing",
+    "memberCount": "28,000+ members",
+    "description": "Mastering Upwork profile search algorithms, client interview preparation, and project reviews.",
+    "joinUrl": "https://discord.gg/upwork",
+    "tags": [
+      "upwork",
+      "gigs",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-discord-18",
     "title": "Freelancers Collective Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -943,23 +961,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-discord-19",
-    "title": "Upwork & Freelance Pros Discord",
-    "platform": "Discord",
-    "category": "Platform Freelancing",
-    "memberCount": "28,000+ members",
-    "description": "Mastering Upwork profile search algorithms, client interview preparation, and project reviews.",
-    "joinUrl": "https://discord.gg/upwork",
-    "tags": [
-      "upwork",
-      "gigs",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-discord-20",
