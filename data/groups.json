@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-telegram-24",
+    "title": "Freelance Gigs Telegram",
+    "platform": "Telegram",
+    "category": "Contracting Leads",
+    "memberCount": "41,000+ members",
+    "description": "Direct contractor leads for content writing, admin assistance, graphic design, and research.",
+    "joinUrl": "https://t.me/freelance",
+    "tags": [
+      "freelance",
+      "leads",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-telegram-23",
     "title": "Remote Workers Broadcast Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1015,23 +1033,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-telegram-24",
-    "title": "Freelance Gigs Telegram",
-    "platform": "Telegram",
-    "category": "Contracting Leads",
-    "memberCount": "41,000+ members",
-    "description": "Direct contractor leads for content writing, admin assistance, graphic design, and research.",
-    "joinUrl": "https://t.me/freelance",
-    "tags": [
-      "freelance",
-      "leads",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-telegram-25",
