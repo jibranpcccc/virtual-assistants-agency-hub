@@ -1,5 +1,23 @@
 [
   {
+    "id": "global-virtual-assistants-remote-operations-hub-forum-26",
+    "title": "Upwork Community Forum",
+    "platform": "Forum",
+    "category": "Platform Discussions",
+    "memberCount": "320,000+ members",
+    "description": "Official forum for Upwork freelancers and clients discussing contract terms, payments, and badges.",
+    "joinUrl": "https://community.upwork.com",
+    "tags": [
+      "upwork",
+      "official",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "global-virtual-assistants-remote-operations-hub-telegram-25",
     "title": "Digital Nomad Network Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1051,23 +1069,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "global-virtual-assistants-remote-operations-hub-forum-26",
-    "title": "Upwork Community Forum",
-    "platform": "Forum",
-    "category": "Platform Discussions",
-    "memberCount": "320,000+ members",
-    "description": "Official forum for Upwork freelancers and clients discussing contract terms, payments, and badges.",
-    "joinUrl": "https://community.upwork.com",
-    "tags": [
-      "upwork",
-      "official",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "global-virtual-assistants-remote-operations-hub-forum-27",
